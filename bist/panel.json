@@ -1,0 +1,1816 @@
+{
+ "guncelleme": "2026-12-17T11:43+00:00",
+ "tarih": "2026-12-17",
+ "rejim": {
+  "ad": "NÖTR",
+  "skor": 0,
+  "bilesenler": {
+   "Dolar bazlı trend": -1,
+   "Gelişen piyasalara göre güç": -1,
+   "BlackRock TUR akışı": 1,
+   "Kur stresi": 1
+  },
+  "gecmis": [
+   {
+    "tarih": "2025-12-18",
+    "xu100_usd": 265.0653,
+    "skor": 3
+   },
+   {
+    "tarih": "2025-12-19",
+    "xu100_usd": 265.2255,
+    "skor": 3
+   },
+   {
+    "tarih": "2025-12-22",
+    "xu100_usd": 264.203,
+    "skor": 4
+   },
+   {
+    "tarih": "2025-12-23",
+    "xu100_usd": 263.5416,
+    "skor": 4
+   },
+   {
+    "tarih": "2025-12-24",
+    "xu100_usd": 264.6699,
+    "skor": 4
+   },
+   {
+    "tarih": "2025-12-25",
+    "xu100_usd": 264.4231,
+    "skor": 4
+   },
+   {
+    "tarih": "2025-12-26",
+    "xu100_usd": 263.4479,
+    "skor": 3
+   },
+   {
+    "tarih": "2025-12-29",
+    "xu100_usd": 259.846,
+    "skor": 3
+   },
+   {
+    "tarih": "2025-12-30",
+    "xu100_usd": 261.2392,
+    "skor": 3
+   },
+   {
+    "tarih": "2025-12-31",
+    "xu100_usd": 262.216,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-02",
+    "xu100_usd": 267.7311,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-05",
+    "xu100_usd": 271.9745,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-06",
+    "xu100_usd": 279.5621,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-07",
+    "xu100_usd": 279.5913,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-08",
+    "xu100_usd": 280.8622,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-09",
+    "xu100_usd": 283.4872,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-12",
+    "xu100_usd": 284.1269,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-13",
+    "xu100_usd": 287.0066,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-14",
+    "xu100_usd": 286.2281,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-15",
+    "xu100_usd": 287.8456,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-16",
+    "xu100_usd": 292.7405,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-01-19",
+    "xu100_usd": 294.6961,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-20",
+    "xu100_usd": 295.9025,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-21",
+    "xu100_usd": 294.3047,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-22",
+    "xu100_usd": 296.3843,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-23",
+    "xu100_usd": 299.6412,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-26",
+    "xu100_usd": 303.8202,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-27",
+    "xu100_usd": 302.1523,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-28",
+    "xu100_usd": 308.6925,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-29",
+    "xu100_usd": 318.1236,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-01-30",
+    "xu100_usd": 318.2892,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-02",
+    "xu100_usd": 313.397,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-03",
+    "xu100_usd": 319.2114,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-04",
+    "xu100_usd": 319.1452,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-05",
+    "xu100_usd": 311.7898,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-06",
+    "xu100_usd": 310.2484,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-09",
+    "xu100_usd": 317.4317,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-10",
+    "xu100_usd": 316.3308,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-11",
+    "xu100_usd": 315.8808,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-12",
+    "xu100_usd": 324.7146,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-13",
+    "xu100_usd": 324.7194,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-16",
+    "xu100_usd": 328.1785,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-17",
+    "xu100_usd": 325.2785,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-18",
+    "xu100_usd": 326.052,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-19",
+    "xu100_usd": 315.0438,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-20",
+    "xu100_usd": 318.0072,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-02-23",
+    "xu100_usd": 320.8021,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-02-24",
+    "xu100_usd": 320.4991,
+    "skor": 4
+   },
+   {
+    "tarih": "2026-02-25",
+    "xu100_usd": 314.5823,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-02-26",
+    "xu100_usd": 315.9988,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-02-27",
+    "xu100_usd": 312.3391,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-03-02",
+    "xu100_usd": 303.7318,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-03-03",
+    "xu100_usd": 294.278,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-04",
+    "xu100_usd": 294.1133,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-05",
+    "xu100_usd": 296.8126,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-06",
+    "xu100_usd": 290.3194,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-09",
+    "xu100_usd": 288.2971,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-10",
+    "xu100_usd": 298.9052,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-11",
+    "xu100_usd": 299.0004,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-03-12",
+    "xu100_usd": 300.8769,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-13",
+    "xu100_usd": 296.5019,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-16",
+    "xu100_usd": 293.523,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-17",
+    "xu100_usd": 298.3444,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-18",
+    "xu100_usd": 296.2898,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-19",
+    "xu100_usd": 294.5695,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-23",
+    "xu100_usd": 297.0279,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-24",
+    "xu100_usd": 291.6932,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-25",
+    "xu100_usd": 291.7457,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-03-26",
+    "xu100_usd": 286.4674,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-27",
+    "xu100_usd": 285.8176,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-30",
+    "xu100_usd": 284.0246,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-03-31",
+    "xu100_usd": 287.6546,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-04-01",
+    "xu100_usd": 290.6505,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-04-02",
+    "xu100_usd": 292.7543,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-04-03",
+    "xu100_usd": 290.1672,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-04-06",
+    "xu100_usd": 294.2474,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-04-07",
+    "xu100_usd": 290.4309,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-04-08",
+    "xu100_usd": 303.4545,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-04-09",
+    "xu100_usd": 306.5296,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-04-10",
+    "xu100_usd": 315.146,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-04-13",
+    "xu100_usd": 314.3618,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-04-14",
+    "xu100_usd": 317.4653,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-04-15",
+    "xu100_usd": 317.8866,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-04-16",
+    "xu100_usd": 316.6534,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-04-17",
+    "xu100_usd": 325.28,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-04-20",
+    "xu100_usd": 322.5546,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-04-21",
+    "xu100_usd": 320.0872,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-04-22",
+    "xu100_usd": 318.8718,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-04-24",
+    "xu100_usd": 320.5085,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-04-27",
+    "xu100_usd": 323.9137,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-04-28",
+    "xu100_usd": 317.1564,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-04-29",
+    "xu100_usd": 317.0275,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-04-30",
+    "xu100_usd": 319.7308,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-05-04",
+    "xu100_usd": 317.9843,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-05",
+    "xu100_usd": 320.6907,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-05-06",
+    "xu100_usd": 329.1122,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-05-07",
+    "xu100_usd": 331.6863,
+    "skor": 3
+   },
+   {
+    "tarih": "2026-05-08",
+    "xu100_usd": 332.1803,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-11",
+    "xu100_usd": 333.5583,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-12",
+    "xu100_usd": 325.3866,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-13",
+    "xu100_usd": 320.8211,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-14",
+    "xu100_usd": 321.9316,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-15",
+    "xu100_usd": 315.8401,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-18",
+    "xu100_usd": 307.8474,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-05-20",
+    "xu100_usd": 306.9208,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-05-21",
+    "xu100_usd": 288.0064,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-05-22",
+    "xu100_usd": 302.1032,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-05-25",
+    "xu100_usd": 302.7954,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-05-26",
+    "xu100_usd": 297.7074,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-01",
+    "xu100_usd": 298.4342,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-02",
+    "xu100_usd": 308.9896,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-03",
+    "xu100_usd": 303.395,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-04",
+    "xu100_usd": 301.2988,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-05",
+    "xu100_usd": 297.4314,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-08",
+    "xu100_usd": 300.7043,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-09",
+    "xu100_usd": 297.9318,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-10",
+    "xu100_usd": 297.4341,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-11",
+    "xu100_usd": 297.0887,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-12",
+    "xu100_usd": 301.3035,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-06-15",
+    "xu100_usd": 312.0359,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-16",
+    "xu100_usd": 312.1493,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-17",
+    "xu100_usd": 310.7188,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-18",
+    "xu100_usd": 319.356,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-19",
+    "xu100_usd": 317.3562,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-22",
+    "xu100_usd": 316.9766,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-23",
+    "xu100_usd": 312.6571,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-06-24",
+    "xu100_usd": 308.1192,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-25",
+    "xu100_usd": 306.3563,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-06-26",
+    "xu100_usd": 306.6628,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-06-29",
+    "xu100_usd": 304.0906,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-06-30",
+    "xu100_usd": 302.5335,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-07-01",
+    "xu100_usd": 308.8282,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-07-02",
+    "xu100_usd": 309.1787,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-03",
+    "xu100_usd": 308.3847,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-07-06",
+    "xu100_usd": 307.9791,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-07-07",
+    "xu100_usd": 309.4555,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-07-08",
+    "xu100_usd": 302.4596,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-07-09",
+    "xu100_usd": 300.2595,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-10",
+    "xu100_usd": 304.8521,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-07-13",
+    "xu100_usd": 299.7785,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-14",
+    "xu100_usd": 299.3503,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-07-16",
+    "xu100_usd": 302.3351,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-07-17",
+    "xu100_usd": 296.6021,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-07-20",
+    "xu100_usd": 298.3272,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-07-21",
+    "xu100_usd": 296.1376,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-22",
+    "xu100_usd": 299.1327,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-23",
+    "xu100_usd": 297.4428,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-24",
+    "xu100_usd": 294.6158,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-07-27",
+    "xu100_usd": 290.8358,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-28",
+    "xu100_usd": 288.903,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-07-29",
+    "xu100_usd": 284.6591,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-07-30",
+    "xu100_usd": 279.8052,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-07-31",
+    "xu100_usd": 283.2819,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-03",
+    "xu100_usd": 282.0287,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-04",
+    "xu100_usd": 287.7816,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-05",
+    "xu100_usd": 287.7078,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-06",
+    "xu100_usd": 289.3217,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-07",
+    "xu100_usd": 288.9143,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-10",
+    "xu100_usd": 289.3324,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-11",
+    "xu100_usd": 287.0194,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-12",
+    "xu100_usd": 295.05,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-13",
+    "xu100_usd": 295.2796,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-14",
+    "xu100_usd": 296.116,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-17",
+    "xu100_usd": 294.9905,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-08-18",
+    "xu100_usd": 294.7099,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-08-19",
+    "xu100_usd": 301.063,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-08-20",
+    "xu100_usd": 299.7119,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-08-21",
+    "xu100_usd": 302.1743,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-08-24",
+    "xu100_usd": 301.5966,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-08-25",
+    "xu100_usd": 300.8622,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-08-26",
+    "xu100_usd": 304.3143,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-08-27",
+    "xu100_usd": 302.2084,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-08-28",
+    "xu100_usd": 303.5779,
+    "skor": 2
+   },
+   {
+    "tarih": "2026-08-31",
+    "xu100_usd": 296.9332,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-09-01",
+    "xu100_usd": 294.7169,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-02",
+    "xu100_usd": 290.2338,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-03",
+    "xu100_usd": 287.6824,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-04",
+    "xu100_usd": 289.3335,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-07",
+    "xu100_usd": 292.1651,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-08",
+    "xu100_usd": 297.1916,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-09-09",
+    "xu100_usd": 298.6852,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-09-10",
+    "xu100_usd": 296.4467,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-09-11",
+    "xu100_usd": 297.9584,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-09-14",
+    "xu100_usd": 292.8128,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-15",
+    "xu100_usd": 285.5731,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-16",
+    "xu100_usd": 269.3349,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-17",
+    "xu100_usd": 277.0664,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-18",
+    "xu100_usd": 272.445,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-21",
+    "xu100_usd": 273.2854,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-22",
+    "xu100_usd": 270.2894,
+    "skor": -3
+   },
+   {
+    "tarih": "2026-09-23",
+    "xu100_usd": 271.0856,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-24",
+    "xu100_usd": 263.4142,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-25",
+    "xu100_usd": 263.6394,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-28",
+    "xu100_usd": 256.9809,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-29",
+    "xu100_usd": 250.8261,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-09-30",
+    "xu100_usd": 243.2457,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-01",
+    "xu100_usd": 249.4357,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-02",
+    "xu100_usd": 249.8662,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-05",
+    "xu100_usd": 253.0866,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-06",
+    "xu100_usd": 251.5891,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-07",
+    "xu100_usd": 245.7824,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-08",
+    "xu100_usd": 247.9411,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-09",
+    "xu100_usd": 249.0049,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-12",
+    "xu100_usd": 246.2135,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-13",
+    "xu100_usd": 247.9589,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-14",
+    "xu100_usd": 244.8825,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-15",
+    "xu100_usd": 243.797,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-16",
+    "xu100_usd": 236.7589,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-19",
+    "xu100_usd": 230.7632,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-20",
+    "xu100_usd": 237.7944,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-21",
+    "xu100_usd": 232.8262,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-22",
+    "xu100_usd": 225.8133,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-23",
+    "xu100_usd": 223.7328,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-26",
+    "xu100_usd": 224.0553,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-27",
+    "xu100_usd": 223.8655,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-28",
+    "xu100_usd": 223.6083,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-10-30",
+    "xu100_usd": 215.4798,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-11-02",
+    "xu100_usd": 219.3593,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-11-03",
+    "xu100_usd": 220.491,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-04",
+    "xu100_usd": 229.6898,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-05",
+    "xu100_usd": 226.185,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-11-06",
+    "xu100_usd": 229.1653,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-11-09",
+    "xu100_usd": 233.329,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-11-10",
+    "xu100_usd": 232.1886,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-11-11",
+    "xu100_usd": 232.9971,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-12",
+    "xu100_usd": 234.6064,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-13",
+    "xu100_usd": 235.2347,
+    "skor": -2
+   },
+   {
+    "tarih": "2026-11-16",
+    "xu100_usd": 234.9528,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-11-17",
+    "xu100_usd": 231.3268,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-18",
+    "xu100_usd": 227.4367,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-11-19",
+    "xu100_usd": 225.7583,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-11-20",
+    "xu100_usd": 220.4358,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-11-23",
+    "xu100_usd": 219.3547,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-24",
+    "xu100_usd": 216.4054,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-25",
+    "xu100_usd": 210.1881,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-11-26",
+    "xu100_usd": 211.7078,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-11-27",
+    "xu100_usd": 216.3171,
+    "skor": 1
+   },
+   {
+    "tarih": "2026-11-30",
+    "xu100_usd": 215.4794,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-12-01",
+    "xu100_usd": 219.1185,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-12-02",
+    "xu100_usd": 218.3441,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-12-03",
+    "xu100_usd": 213.7288,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-12-04",
+    "xu100_usd": 214.4013,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-12-07",
+    "xu100_usd": 209.4916,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-12-08",
+    "xu100_usd": 208.9426,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-12-09",
+    "xu100_usd": 211.4585,
+    "skor": -1
+   },
+   {
+    "tarih": "2026-12-10",
+    "xu100_usd": 211.8452,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-12-11",
+    "xu100_usd": 210.6039,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-12-14",
+    "xu100_usd": 212.4111,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-12-15",
+    "xu100_usd": 212.601,
+    "skor": 0
+   },
+   {
+    "tarih": "2026-12-16",
+    "xu100_usd": 208.7211,
+    "skor": 0
+   }
+  ]
+ },
+ "iz": {
+  "tur_cmf20": 0.05652114214133247,
+  "tur_20g_%": -14.502369668246452,
+  "tur_hacim_z": -0.07057854156076729,
+  "tur_eem_20g_%": -10.79772749451603,
+  "usdtry_20g_%": 1.659988665232004,
+  "sepet": [
+   {
+    "hisse": "ASELS",
+    "agirlik": 14.24,
+    "getiri_20g_%": -1.0,
+    "cmf20": -0.174
+   },
+   {
+    "hisse": "TUPRS",
+    "agirlik": 11.09,
+    "getiri_20g_%": -6.1,
+    "cmf20": -0.18
+   },
+   {
+    "hisse": "BIMAS",
+    "agirlik": 11.08,
+    "getiri_20g_%": -1.8,
+    "cmf20": -0.141
+   },
+   {
+    "hisse": "THYAO",
+    "agirlik": 4.9,
+    "getiri_20g_%": 1.2,
+    "cmf20": -0.056
+   },
+   {
+    "hisse": "KCHOL",
+    "agirlik": 4.6,
+    "getiri_20g_%": -8.9,
+    "cmf20": -0.213
+   },
+   {
+    "hisse": "AKBNK",
+    "agirlik": 3.39,
+    "getiri_20g_%": -17.7,
+    "cmf20": -0.268
+   },
+   {
+    "hisse": "EREGL",
+    "agirlik": 3.38,
+    "getiri_20g_%": -5.4,
+    "cmf20": -0.311
+   },
+   {
+    "hisse": "TCELL",
+    "agirlik": 3.36,
+    "getiri_20g_%": -16.0,
+    "cmf20": -0.14
+   },
+   {
+    "hisse": "YKBNK",
+    "agirlik": 3.35,
+    "getiri_20g_%": -16.2,
+    "cmf20": -0.21
+   },
+   {
+    "hisse": "ISCTR",
+    "agirlik": 2.56,
+    "getiri_20g_%": -12.9,
+    "cmf20": -0.296
+   },
+   {
+    "hisse": "ASTOR",
+    "agirlik": 2.53,
+    "getiri_20g_%": -2.4,
+    "cmf20": -0.141
+   },
+   {
+    "hisse": "TAVHL",
+    "agirlik": 2.04,
+    "getiri_20g_%": -4.1,
+    "cmf20": -0.106
+   },
+   {
+    "hisse": "MGROS",
+    "agirlik": 1.52,
+    "getiri_20g_%": -10.3,
+    "cmf20": -0.078
+   },
+   {
+    "hisse": "PGSUS",
+    "agirlik": 1.52,
+    "getiri_20g_%": 4.6,
+    "cmf20": -0.113
+   },
+   {
+    "hisse": "TOASO",
+    "agirlik": 1.43,
+    "getiri_20g_%": 15.3,
+    "cmf20": 0.001
+   },
+   {
+    "hisse": "MPARK",
+    "agirlik": 1.43,
+    "getiri_20g_%": 1.2,
+    "cmf20": 0.077
+   },
+   {
+    "hisse": "ENERY",
+    "agirlik": 1.36,
+    "getiri_20g_%": 10.2,
+    "cmf20": 0.374
+   },
+   {
+    "hisse": "YGGYO",
+    "agirlik": 1.34,
+    "getiri_20g_%": -1.4,
+    "cmf20": -0.113
+   },
+   {
+    "hisse": "AEFES",
+    "agirlik": 1.32,
+    "getiri_20g_%": -6.4,
+    "cmf20": -0.045
+   },
+   {
+    "hisse": "EKGYO",
+    "agirlik": 1.19,
+    "getiri_20g_%": -17.2,
+    "cmf20": -0.268
+   },
+   {
+    "hisse": "KRDMD",
+    "agirlik": 1.17,
+    "getiri_20g_%": -8.0,
+    "cmf20": -0.183
+   },
+   {
+    "hisse": "TRALT",
+    "agirlik": 1.15,
+    "getiri_20g_%": -7.8,
+    "cmf20": -0.187
+   },
+   {
+    "hisse": "ENJSA",
+    "agirlik": 1.02,
+    "getiri_20g_%": -12.9,
+    "cmf20": -0.267
+   },
+   {
+    "hisse": "BRSAN",
+    "agirlik": 0.91,
+    "getiri_20g_%": 6.0,
+    "cmf20": -0.038
+   },
+   {
+    "hisse": "SASA",
+    "agirlik": 0.87,
+    "getiri_20g_%": -18.7,
+    "cmf20": -0.252
+   }
+  ],
+  "artan": {
+   "BIMAS": 0.43,
+   "TCELL": 0.13,
+   "PGSUS": 0.04,
+   "MGROS": 0.04,
+   "BRSAN": 0.03
+  },
+  "azalan": {
+   "ASELS": -0.18,
+   "YKBNK": -0.1,
+   "AKBNK": -0.09,
+   "EREGL": -0.07,
+   "TRALT": -0.07
+  },
+  "kaynak": "stockanalysis",
+  "msci": {
+   "duyuru_yaklasik": "2027-02-09",
+   "yururluk": "2027-02-26",
+   "gun_kaldi": 71
+  }
+ },
+ "faktor_agirlik": {
+  "deger": 0.25,
+  "kalite": 0.25,
+  "momentum": 0.2,
+  "dusuk_oynaklik": 0.15,
+  "buyukluk": 0.15
+ },
+ "model": [
+  {
+   "hisse": "KCHOL",
+   "sektor": "Energy Minerals",
+   "agirlik_%": 11.5,
+   "skor": 0.85,
+   "fk": 7.3,
+   "roe": 8.4,
+   "oynaklik_%": 32.0
+  },
+  {
+   "hisse": "BIMAS",
+   "sektor": "Retail Trade",
+   "agirlik_%": 11.1,
+   "skor": 0.74,
+   "fk": 14.4,
+   "roe": 17.3,
+   "oynaklik_%": 33.2
+  },
+  {
+   "hisse": "THYAO",
+   "sektor": "Transportation",
+   "agirlik_%": 10.9,
+   "skor": 1.05,
+   "fk": 4.1,
+   "roe": 12.7,
+   "oynaklik_%": 34.1
+  },
+  {
+   "hisse": "TUPRS",
+   "sektor": "Energy Minerals",
+   "agirlik_%": 9.1,
+   "skor": 1.12,
+   "fk": 5.1,
+   "roe": 29.1,
+   "oynaklik_%": 40.4
+  },
+  {
+   "hisse": "AYGAZ",
+   "sektor": "Utilities",
+   "agirlik_%": 8.8,
+   "skor": 0.81,
+   "fk": 3.7,
+   "roe": 17.7,
+   "oynaklik_%": 42.1
+  },
+  {
+   "hisse": "RGYAS",
+   "sektor": "Finance",
+   "agirlik_%": 8.2,
+   "skor": 1.17,
+   "fk": 2.5,
+   "roe": 14.7,
+   "oynaklik_%": 31.0
+  },
+  {
+   "hisse": "AYDEM",
+   "sektor": "Utilities",
+   "agirlik_%": 7.6,
+   "skor": 0.72,
+   "fk": 6.0,
+   "roe": 4.1,
+   "oynaklik_%": 48.4
+  },
+  {
+   "hisse": "TSKB",
+   "sektor": "Finance",
+   "agirlik_%": 7.6,
+   "skor": 0.9,
+   "fk": 2.3,
+   "roe": 22.0,
+   "oynaklik_%": 33.4
+  },
+  {
+   "hisse": "GARAN",
+   "sektor": "Finance",
+   "agirlik_%": 6.8,
+   "skor": 0.86,
+   "fk": 4.7,
+   "roe": 26.2,
+   "oynaklik_%": 37.2
+  },
+  {
+   "hisse": "ISCTR",
+   "sektor": "Finance",
+   "agirlik_%": 6.6,
+   "skor": 0.8,
+   "fk": 4.3,
+   "roe": 15.3,
+   "oynaklik_%": 38.2
+  },
+  {
+   "hisse": "TCKRC",
+   "sektor": "Producer Manufacturing",
+   "agirlik_%": 5.9,
+   "skor": 0.82,
+   "fk": 7.0,
+   "roe": 38.7,
+   "oynaklik_%": 62.5
+  },
+  {
+   "hisse": "VAKBN",
+   "sektor": "Finance",
+   "agirlik_%": 5.8,
+   "skor": 0.95,
+   "fk": 3.3,
+   "roe": 24.8,
+   "oynaklik_%": 43.4
+  }
+ ],
+ "analiz_adi": "Model portföy (portföyün henüz girilmedi — 100.000 TL varsayımı)",
+ "portfoy_kaynak": null,
+ "portfoy_deger_tl": 100000.0,
+ "eksik_veri": [],
+ "risk": {
+  "vol_yil_%": 22.4,
+  "var95_1ay_%": 10.2,
+  "cvar95_1ay_%": 13.3,
+  "var95_1ay_tl": 10219.0,
+  "beta": 0.92,
+  "en_kotu_dusus_%": -20.3,
+  "etkin_bahis": 11.2,
+  "hisse_sayisi": 12,
+  "korelasyon_ciftleri": [
+   [
+    "TSKB",
+    "GARAN",
+    0.77
+   ],
+   [
+    "TSKB",
+    "ISCTR",
+    0.8
+   ],
+   [
+    "GARAN",
+    "ISCTR",
+    0.84
+   ]
+  ],
+  "tablo": [
+   {
+    "hisse": "KCHOL",
+    "agirlik_%": 11.5,
+    "risk_katki_%": 13.5,
+    "oynaklik_%": 34.5,
+    "deger_tl": 11541.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "BIMAS",
+    "agirlik_%": 11.1,
+    "risk_katki_%": 11.0,
+    "oynaklik_%": 35.2,
+    "deger_tl": 11131.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "THYAO",
+    "agirlik_%": 10.9,
+    "risk_katki_%": 10.7,
+    "oynaklik_%": 32.7,
+    "deger_tl": 10856.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "TSKB",
+    "agirlik_%": 7.6,
+    "risk_katki_%": 8.9,
+    "oynaklik_%": 36.6,
+    "deger_tl": 7577.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "ISCTR",
+    "agirlik_%": 6.6,
+    "risk_katki_%": 8.3,
+    "oynaklik_%": 38.8,
+    "deger_tl": 6615.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "GARAN",
+    "agirlik_%": 6.8,
+    "risk_katki_%": 8.0,
+    "oynaklik_%": 38.0,
+    "deger_tl": 6805.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "AYDEM",
+    "agirlik_%": 7.6,
+    "risk_katki_%": 7.2,
+    "oynaklik_%": 42.1,
+    "deger_tl": 7631.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "TUPRS",
+    "agirlik_%": 9.1,
+    "risk_katki_%": 6.6,
+    "oynaklik_%": 36.5,
+    "deger_tl": 9146.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "AYGAZ",
+    "agirlik_%": 8.8,
+    "risk_katki_%": 6.6,
+    "oynaklik_%": 37.8,
+    "deger_tl": 8784.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "TCKRC",
+    "agirlik_%": 5.9,
+    "risk_katki_%": 6.6,
+    "oynaklik_%": 56.0,
+    "deger_tl": 5912.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "VAKBN",
+    "agirlik_%": 5.8,
+    "risk_katki_%": 6.6,
+    "oynaklik_%": 40.9,
+    "deger_tl": 5829.0,
+    "cikis_gun": 0.0
+   },
+   {
+    "hisse": "RGYAS",
+    "agirlik_%": 8.2,
+    "risk_katki_%": 5.8,
+    "oynaklik_%": 32.0,
+    "deger_tl": 8174.0,
+    "cikis_gun": 0.0
+   }
+  ]
+ },
+ "senaryo": [
+  {
+   "senaryo": "Eylül 2026 tekrarı: BIST −%17",
+   "portfoy_%": -15.7,
+   "tl": -15741.0,
+   "en_cok_etkilenen": "ISCTR %-20,2"
+  },
+  {
+   "senaryo": "Sert düzeltme: BIST −%25",
+   "portfoy_%": -23.2,
+   "tl": -23236.0,
+   "en_cok_etkilenen": "ISCTR %-29,4"
+  },
+  {
+   "senaryo": "Kur şoku: USDTRY +%15",
+   "portfoy_%": -0.8,
+   "tl": -809.0,
+   "en_cok_etkilenen": "TUPRS %-7,5"
+  },
+  {
+   "senaryo": "Orta Doğu / petrol +%30",
+   "portfoy_%": -1.7,
+   "tl": -1700.0,
+   "en_cok_etkilenen": "THYAO %-5,2"
+  },
+  {
+   "senaryo": "Banka krizi: XBANK −%25",
+   "portfoy_%": -14.3,
+   "tl": -14312.0,
+   "en_cok_etkilenen": "ISCTR %-24,5"
+  },
+  {
+   "senaryo": "Tarihsel en kötü 20 gün (2026-09-09 → 2026-10-07, XU100 %-16,4)",
+   "portfoy_%": -7.7,
+   "tl": -7677.0,
+   "en_cok_etkilenen": ""
+  }
+ ],
+ "katki": {
+  "yatirilacak_tl": 37500.0,
+  "nakit_bekleyen_tl": 12500.0,
+  "liste": [
+   {
+    "hisse": "KCHOL",
+    "tutar_tl": 4328.0,
+    "fiyat": 178.1,
+    "lot": 24
+   },
+   {
+    "hisse": "BIMAS",
+    "tutar_tl": 4174.0,
+    "fiyat": 382.75,
+    "lot": 10
+   },
+   {
+    "hisse": "THYAO",
+    "tutar_tl": 4071.0,
+    "fiyat": 327.75,
+    "lot": 12
+   },
+   {
+    "hisse": "TUPRS",
+    "tutar_tl": 3430.0,
+    "fiyat": 324.75,
+    "lot": 10
+   },
+   {
+    "hisse": "AYGAZ",
+    "tutar_tl": 3294.0,
+    "fiyat": 231.8,
+    "lot": 14
+   },
+   {
+    "hisse": "RGYAS",
+    "tutar_tl": 3065.0,
+    "fiyat": 151.8,
+    "lot": 20
+   },
+   {
+    "hisse": "AYDEM",
+    "tutar_tl": 2862.0,
+    "fiyat": 15.46,
+    "lot": 185
+   },
+   {
+    "hisse": "TSKB",
+    "tutar_tl": 2841.0,
+    "fiyat": 8.55,
+    "lot": 332
+   },
+   {
+    "hisse": "GARAN",
+    "tutar_tl": 2552.0,
+    "fiyat": 136.1,
+    "lot": 18
+   },
+   {
+    "hisse": "ISCTR",
+    "tutar_tl": 2481.0,
+    "fiyat": 11.01,
+    "lot": 225
+   },
+   {
+    "hisse": "TCKRC",
+    "tutar_tl": 2217.0,
+    "fiyat": 100.8,
+    "lot": 21
+   },
+   {
+    "hisse": "VAKBN",
+    "tutar_tl": 2186.0,
+    "fiyat": 26.72,
+    "lot": 81
+   }
+  ],
+  "hedef_kaynak": "model portföy"
+ },
+ "uyarilar": [
+  "🟡 TSKB ile GARAN korelasyonu 0,77 — neredeyse aynı bahis.",
+  "🟡 TSKB ile ISCTR korelasyonu 0,80 — neredeyse aynı bahis.",
+  "🟡 GARAN ile ISCTR korelasyonu 0,84 — neredeyse aynı bahis.",
+  "🔴 En kötü senaryoda (Sert düzeltme: BIST −%25) kayıp %23,2."
+ ],
+ "faktor_kaniti": null,
+ "model_karne": []
+}
